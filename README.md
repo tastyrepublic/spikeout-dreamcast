@@ -35,8 +35,6 @@ Left: the arcade program running on a PC. Right: the Dreamcast port, running in 
 
 ## Where it is now
 
-<p align="center"><img src="docs/images/fight.jpg" alt="White fighting a gang in the Astro Mall" width="800"></p>
-
 | | |
 |---|---|
 | Intro films, title screen, control demo, score tables | Running, drawn live by the port |
@@ -49,6 +47,7 @@ Left: the arcade program running on a PC. Right: the Dreamcast port, running in 
 | | |
 |---|---|
 | ![Title screen](docs/images/title.jpg) | ![Character select](docs/images/select.jpg) |
+| ![Options screen: difficulty and region](docs/images/options.jpg) | ![White fighting a gang in the Astro Mall](docs/images/fight.jpg) |
 | ![Stage 1, the mall](docs/images/mall.jpg) | ![The docks, from the game's own demo](docs/images/docks.jpg) |
 
 ## How it works
