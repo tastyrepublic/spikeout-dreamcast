@@ -4,11 +4,16 @@
 The arcade's own program, converted to run on the console.</b></p>
 
 <p align="center">
+  <a href="https://buymeacoffee.com/donfy"><img alt="Buy me a coffee" src="https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?logo=buymeacoffee&logoColor=black"></a>
+</p>
+
+<p align="center">
   <a href="#where-it-is-now">Status</a> ·
   <a href="#how-it-works">How it works</a> ·
   <a href="#whats-next">What's next</a> ·
   <a href="#faq">FAQ</a> ·
-  <a href="https://github.com/tastyrepublic/spikeout-recomp">PC version</a>
+  <a href="https://github.com/tastyrepublic/spikeout-recomp">PC version</a> ·
+  <a href="https://buymeacoffee.com/donfy">Buy me a coffee</a>
 </p>
 
 <p align="center"><img src="docs/images/fight.jpg" alt="White fighting a gang in the Astro Mall" width="800"></p>
@@ -70,6 +75,18 @@ job for PCs.
 
 **Can I play the game today?** On a PC, yes, with your own dump of the game:
 [Spikeout: Final Edition Recomp](https://github.com/tastyrepublic/spikeout-recomp).
+
+## Support the project
+
+This port is made in spare time by one person (with an AI helper), and it has a long road ahead: three more fighters,
+more stages and bosses, a test on a real Dreamcast, and link play. If you'd like to see it get there, a coffee helps it
+keep going.
+
+<p align="center">
+  <a href="https://buymeacoffee.com/donfy"><img alt="Buy me a coffee" src="https://img.shields.io/badge/Buy%20me%20a%20coffee-donfy-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black"></a>
+</p>
+
+Not in a position to donate? Starring the repository helps too, so more Spikeout players find it.
 
 ---
 
