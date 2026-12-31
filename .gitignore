@@ -1,0 +1,8 @@
+# This repository holds a page and pictures only. Nothing else belongs here:
+# no source, no disc images, no programs, no ROMs, nothing made from ROMs.
+*
+!.gitignore
+!README.md
+!docs/
+!docs/images/
+!docs/images/*.jpg
