@@ -40,7 +40,8 @@ Left: the arcade program running on a PC. Right: the Dreamcast port, running in 
 | Intro films, title screen, control demo, score tables | Running, drawn live by the port |
 | Start and Options screen (difficulty and region, free play) | Working |
 | Character select | Working on screen; the game itself plays White whoever you pick |
-| Stage 1, the mall | First area playable, with the arcade's enemies, hits, camera, music and voices |
+| The Astro Mall, a later stage | First area playable, with the arcade's enemies, hits, camera, music and voices |
+| Stage 1, Spiker's Camp | Not ported yet; it comes next. The intro video calls the mall "Stage 1", which is wrong: the arcade only reaches it after Stage 2 |
 | Speed | Aiming for a steady 60 frames per second. Mostly there in Flycast; the busiest scene still falls to about 44 |
 | Real Dreamcast | **Not tested yet.** Everything shown here was recorded in Flycast, which does not prove the speed of a real console |
 
@@ -48,7 +49,7 @@ Left: the arcade program running on a PC. Right: the Dreamcast port, running in 
 |---|---|
 | ![Title screen](docs/images/title.jpg) | ![Character select](docs/images/select.jpg) |
 | ![Options screen: difficulty and region](docs/images/options.jpg) | ![White fighting a gang in the Astro Mall](docs/images/fight.jpg) |
-| ![Stage 1, the mall](docs/images/mall.jpg) | ![The docks, from the game's own demo](docs/images/docks.jpg) |
+| ![The Astro Mall](docs/images/mall.jpg) | ![The docks, from the game's own demo](docs/images/docks.jpg) |
 
 ## How it works
 
@@ -62,7 +63,7 @@ job for PCs.
 
 ## What's next
 
-1. Check Stage 1 against the arcade, frame by frame
+1. The arcade's own route after character select (the doors and the map screen), then the real Stage 1, Spiker's Camp
 2. The other three fighters: Spike, Linda and Tenshin
 3. More areas, stages, bosses and the continue screen
 4. A test on a real Dreamcast
