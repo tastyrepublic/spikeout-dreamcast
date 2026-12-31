@@ -8,6 +8,7 @@ The arcade's own program, converted to run on the console.</b></p>
 </p>
 
 <p align="center">
+  <a href="https://youtu.be/4gi6n9CHgpA">Video</a> ·
   <a href="#where-it-is-now">Status</a> ·
   <a href="#how-it-works">How it works</a> ·
   <a href="#whats-next">What's next</a> ·
@@ -16,7 +17,10 @@ The arcade's own program, converted to run on the console.</b></p>
   <a href="https://buymeacoffee.com/donfy">Buy me a coffee</a>
 </p>
 
-<p align="center"><img src="docs/images/fight.jpg" alt="White fighting a gang in the Astro Mall" width="800"></p>
+<p align="center">
+  <a href="https://youtu.be/4gi6n9CHgpA"><img src="docs/images/video.jpg" alt="Watch the intro video on YouTube" width="800"></a><br>
+  <a href="https://youtu.be/4gi6n9CHgpA"><b>▶ Watch the intro video on YouTube</b></a>
+</p>
 
 > [!IMPORTANT]
 > This page is for news about the port. There is **no source code, no disc image and no game data here**, and there is
@@ -30,6 +34,8 @@ The arcade's own program, converted to run on the console.</b></p>
 Left: the arcade program running on a PC. Right: the Dreamcast port, running in the Flycast emulator.
 
 ## Where it is now
+
+<p align="center"><img src="docs/images/fight.jpg" alt="White fighting a gang in the Astro Mall" width="800"></p>
 
 | | |
 |---|---|
